@@ -1,0 +1,193 @@
+////Index////
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Portafolio Personal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Encabezado -->
+<header id="header">
+    <h1>Portafolio Personal</h1>
+</header>
+
+<!-- Contenedor principal -->
+<section class="container" id="projects">
+
+    <!-- Card 1 -->
+    <div class="card" id="card1">
+        <img src="img-proyecto1.jpg" alt="Sistema de Gestión">
+
+        <div class="card-content">
+            <h2>Sistema de Gestión</h2>
+            <p>
+                Proyecto que simula un sistema de gestión de ventas,
+                utilizando clases como Cliente, Producto y Venta.
+            </p>
+
+            <ul>
+                <li>Python</li>
+                <li>UML</li>
+            </ul>
+
+            <div class="buttons">
+                <a href="#" class="btn code">Código</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card" id="card2">
+        <img src="img-proyecto2.jpg" alt="Análisis de Datos">
+
+        <div class="card-content">
+            <h2>Análisis de Datos</h2>
+            <p>
+                Proyecto para el análisis de datos básicos utilizando
+                listas, diccionarios y estructuras de Python.
+            </p>
+
+            <ul>
+                <li>Python</li>
+                <li>Diccionarios</li>
+            </ul>
+
+            <div class="buttons">
+                <a href="#" class="btn code">Código</a>
+            </div>
+        </div>
+    </div>
+
+     <!-- Card 3 -->
+    <div class="card" id="card3">
+        <img src="img-proyecto3.jpg" alt="Entrada y Salida">
+
+        <div class="card-content">
+            <h2>Entrada y Salida</h2>
+            <p>
+                Proyecto que simula un sistema de entrada y salida,
+                utilizando clases Usuario.
+            </p>
+
+            <ul>
+                <li>Python</li>
+                <li>UML</li>
+            </ul>
+
+            <div class="buttons">
+                <a href="#" class="btn code">Código</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="footer">
+    <p>© 2025 | Portafolio de Luis Angel Picazo Viveros</p>
+</footer>
+
+</body>
+</html>
+
+//////////////////////////////////////////////////////////////////////////
+////Css////
+/* ===== SELECTORES DE ETIQUETA ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eaf2f8;
+}
+
+h1, h2 {
+    margin: 0;
+}
+
+p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* ===== SELECTORES DE ID ===== */
+#header {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+#footer {
+    background-color: #145a32;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* ===== CONTENEDOR FLEX ===== */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* ===== SELECTORES DE CLASE ===== */
+.card {
+    background-color: #fff;
+    width: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content ul {
+    padding-left: 20px;
+}
+
+.card-content li {
+    font-size: 13px;
+}
+
+/* ===== BOTONES ===== */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    color: white;
+}
+
+.demo {
+    background-color: #3498db;
+}
+
+.code {
+    background-color: #2ecc71;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
